@@ -440,14 +440,23 @@ export default function Home() {
               })}
             </div>
 
-            {/* View Menu Button in Right Corner above the images */}
-            <div className="flex justify-end shrink-0">
+            {/* View Menu & Digital Menu Buttons in Right Corner above the images */}
+            <div className="flex flex-wrap items-center justify-start sm:justify-end gap-2.5 shrink-0">
+              <a
+                href="https://zillout.com/pub/detail/931"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-[13px] font-semibold border border-[#B36840] text-[#B36840] bg-white hover:bg-[#FBF2ED] transition-all hover:scale-105 shadow-sm whitespace-nowrap"
+              >
+                <span>Digital Menu &amp; Details</span>
+                <span>↗</span>
+              </a>
               <a
                 href={currentCategory.pdf}
                 target="_blank"
                 rel="noopener noreferrer"
                 style={{ backgroundColor: '#B36840', color: '#ffffff' }}
-                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-[13px] font-semibold transition-all hover:bg-[#96522E] hover:scale-105 shadow-sm"
+                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-[13px] font-semibold transition-all hover:bg-[#96522E] hover:scale-105 shadow-sm whitespace-nowrap"
               >
                 <span>View {currentCategory.pdfLabel ? `${currentCategory.pdfLabel} (PDF)` : `${currentCategory.label} (PDF)`}</span>
                 <span>↗</span>
@@ -498,7 +507,7 @@ export default function Home() {
             })}
           </div>
 
-          <div className="menu-bottom text-center mt-12">
+          <div className="menu-bottom flex flex-wrap items-center justify-center gap-6 text-center mt-12">
             <a
               href={currentCategory.pdf}
               target="_blank"
@@ -507,6 +516,14 @@ export default function Home() {
               className="underline-link inline-block text-[14px] font-semibold border-b pb-1 hover:opacity-80 transition-opacity"
             >
               View the full {currentCategory.pdfLabel ? `${currentCategory.pdfLabel} (PDF)` : `${currentCategory.label} (PDF)`} →
+            </a>
+            <a
+              href="https://zillout.com/pub/detail/931"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline-link inline-block text-[14px] font-semibold text-[#1E1815] border-b border-[#1E1815] pb-1 hover:text-[#B36840] hover:border-[#B36840] transition-colors"
+            >
+              Digital Menu &amp; Venue Details ↗
             </a>
           </div>
         </div>
@@ -708,6 +725,10 @@ export default function Home() {
                   <span className="text-white/70">Email: </span>
                   <a href="mailto:contact@ouzapune.com" className="hover:underline font-medium text-white">contact@ouzapune.com</a>
                 </p>
+                <p>
+                  <span className="text-white/70">Digital Menu &amp; Details: </span>
+                  <a href="https://zillout.com/pub/detail/931" target="_blank" rel="noopener noreferrer" className="hover:underline font-medium text-white">Explore on ZillOut ↗</a>
+                </p>
                 <p className="pt-1">
                   <span className="text-white/70">Hours: </span>Open daily · 12:00 PM — 12:00 AM
                 </p>
@@ -825,6 +846,10 @@ export default function Home() {
               <span className="text-[#D6CABE] select-none">/</span>
               <a href="#menu" onClick={closeMenu} className="hover:text-[#B36840] transition-colors">
                 Menu
+              </a>
+              <span className="text-[#D6CABE] select-none">/</span>
+              <a href="https://zillout.com/pub/detail/931" target="_blank" rel="noopener noreferrer" className="hover:text-[#B36840] transition-colors">
+                Digital Menu ↗
               </a>
               <span className="text-[#D6CABE] select-none">/</span>
               <a href="https://maps.app.goo.gl/Qco2t8pqFt7poG3QA?g_st=ic" target="_blank" rel="noopener noreferrer" className="hover:text-[#B36840] transition-colors">

@@ -57,6 +57,10 @@ export default function CTA() {
               <a href="mailto:contact@ouzapune.com" className="hover:underline text-[#B36840]">contact@ouzapune.com</a>
             </p>
             <p className="text-left">
+              <span className="font-semibold text-[#1E1815]">Digital Menu &amp; Details: </span>
+              <a href="https://zillout.com/pub/detail/931" target="_blank" rel="noopener noreferrer" className="hover:underline font-medium text-[#B36840]">Explore Live Menu on ZillOut ↗</a>
+            </p>
+            <p className="text-left">
               <span className="font-semibold text-[#1E1815]">Location: </span>45, Murkute Complex, Baner DP Road, Near Vijay Sales, Pallod Farms, Baner, Pune, Maharashtra 411069
             </p>
           </div>

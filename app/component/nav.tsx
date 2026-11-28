@@ -187,7 +187,7 @@ export default function Navbar({
 
               {/* Dropdown Card */}
               <div
-                className={`absolute top-full left-1/2 -translate-x-1/2 pt-2 w-[220px] transition-all duration-200 z-50 ${
+                className={`absolute top-full left-1/2 -translate-x-1/2 pt-2 w-[250px] transition-all duration-200 z-50 ${
                   dropdownOpen
                     ? 'opacity-100 visible translate-y-0 pointer-events-auto'
                     : 'opacity-0 invisible translate-y-2 pointer-events-none group-hover:opacity-100 group-hover:visible group-hover:translate-y-0 group-hover:pointer-events-auto'
@@ -223,6 +223,17 @@ export default function Navbar({
                   >
                     <span>Cocktail Book</span>
                     <span className="text-[11px] text-[#7A6F66] uppercase font-semibold tracking-wider group-hover/item:text-[#B36840]">PDF ↗</span>
+                  </a>
+                  <div className="my-0.5 border-t border-[#E8DEC8]" />
+                  <a
+                    href="https://zillout.com/pub/detail/931"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    onClick={() => setDropdownOpen(false)}
+                    className="flex items-center justify-between px-3.5 py-2.5 rounded-lg text-[14px] font-semibold text-[#B36840] hover:bg-[#EFEADA] transition-colors group/item"
+                  >
+                    <span>Digital Menu &amp; Details</span>
+                    <span className="text-[11px] uppercase font-semibold tracking-wider">↗</span>
                   </a>
                 </div>
               </div>
@@ -430,6 +441,16 @@ export default function Navbar({
                     >
                       <span className="group-hover:text-[#E29D76] transition-colors">Cocktail Book</span>
                       <span className="text-[11px] font-semibold tracking-wider text-[#E29D76] uppercase">PDF ↗</span>
+                    </a>
+                    <a
+                      href="https://zillout.com/pub/detail/931"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      onClick={handleClose}
+                      className="flex items-center justify-between px-4 py-3 rounded-xl bg-[#B36840]/20 hover:bg-[#B36840]/30 border border-[#E29D76]/30 text-white font-sans text-[15px] font-medium transition-all group"
+                    >
+                      <span className="group-hover:text-[#E29D76] transition-colors">Digital Menu &amp; Details</span>
+                      <span className="text-[11px] font-semibold tracking-wider text-[#E29D76] uppercase">ZILLOUT ↗</span>
                     </a>
                   </div>
                 )}
