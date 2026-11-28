@@ -54,7 +54,7 @@ export default function CTA() {
             </p>
             <p className="text-left">
               <span className="font-semibold text-[#1E1815]">Email: </span>
-              <a href="mailto:contact@ouzapune.com" className="hover:underline text-[#B36840]">contact@ouzapune.com</a>
+              <a href="mailto:ouzabaner@gmail.com" className="hover:underline text-[#B36840]">ouzabaner@gmail.com</a>
             </p>
             <p className="text-left">
               <span className="font-semibold text-[#1E1815]">Digital Menu &amp; Details: </span>

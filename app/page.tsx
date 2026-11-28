@@ -723,7 +723,7 @@ export default function Home() {
                 </p>
                 <p>
                   <span className="text-white/70">Email: </span>
-                  <a href="mailto:contact@ouzapune.com" className="hover:underline font-medium text-white">contact@ouzapune.com</a>
+                  <a href="mailto:ouzabaner@gmail.com" className="hover:underline font-medium text-white">ouzabaner@gmail.com</a>
                 </p>
                 <p>
                   <span className="text-white/70">Digital Menu &amp; Details: </span>
@@ -862,10 +862,10 @@ export default function Home() {
                 EMAIL
               </span>
               <a
-                href="mailto:contact@ouzapune.com"
+                href="mailto:ouzabaner@gmail.com"
                 className="text-[14px] sm:text-[15px] font-medium text-[#1E1815] hover:text-[#B36840] transition-colors"
               >
-                contact@ouzapune.com
+                ouzabaner@gmail.com
               </a>
             </div>
 

@@ -519,7 +519,7 @@ export default function Navbar({
                     <span>Instagram: @ouza_pune</span>
                     <span className="text-[#E29D76]">↗</span>
                   </a>
-                  <a href="mailto:contact@ouzapune.com" className="hover:text-[#E29D76] text-[11px] text-white/60">contact@ouzapune.com</a>
+                  <a href="mailto:ouzabaner@gmail.com" className="hover:text-[#E29D76] text-[11px] text-white/60">ouzabaner@gmail.com</a>
                 </div>
               </div>
             </div>
